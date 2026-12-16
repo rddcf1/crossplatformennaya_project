@@ -42,7 +42,7 @@ web: build/web/index.html
 LUA_C = $(filter-out $(LUA)/lua.c $(LUA)/luac.c,$(wildcard $(LUA)/*.c))
 .PHONY: offline
 offline: build/rally.html
-build/rally.html: WEB_FLAGS = -sSINGLE_FILE=1
+build/rally.html: WEB_FLAGS = -sSINGLE_FILE=1 -sMINIFY_HTML=0
 
 build/web/index.html build/rally.html: $(SRC) src/view.h game.lua shell.html $(LUA)/Makefile
 	mkdir -p build/web
