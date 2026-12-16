@@ -9,18 +9,23 @@ jobs:
       matrix:
         arch: [amd64, i386]
     steps:
-      - uses: actions/checkout@v4
-      - name: Build and test inside a native-width Debian userland
+      - uses: actions/checkout@v6
+      - name: Build and verify target bitness
         run: |
-          docker run --rm -v "$PWD:/game" -w /game ${{ matrix.arch }}/debian:bookworm-slim sh -ec '
-            apt-get update
-            apt-get install -y --no-install-recommends build-essential libsdl2-dev curl ca-certificates
-            make -j2 all test smoke
-            getconf LONG_BIT'
+          arch=${{ matrix.arch }}
+          bits=64
+          if [ "$arch" = i386 ]; then
+            sudo dpkg --add-architecture i386
+            bits=32
+          fi
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends gcc-multilib libsdl2-dev:$arch
+          make -j2 CC="gcc -m$bits" all test smoke
+          file build/rally | grep "ELF $bits-bit"
   windows:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: msys2/setup-msys2@v2
         with:
           msystem: UCRT64
@@ -30,9 +35,11 @@ jobs:
   web:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: docker run --rm -v "$PWD:/src" -w /src emscripten/emsdk:3.1.74 make web web-test
-      - uses: actions/upload-artifact@v4
+      - uses: actions/checkout@v6
+      - run: docker run --rm -v "$PWD:/src" -w /src emscripten/emsdk:3.1.74 make web build/check.js offline
+      - run: node build/check.js tests/game.lua
+      - run: cp build/rally.html build/web/rally.html
+      - uses: actions/upload-artifact@v6
         with:
           name: rally-web
           path: build/web/

@@ -108,9 +108,9 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory build/web
 
 | Категория | Цель | Проверки |
 |---|---|---|
-| Unix | Linux i386 (32 бита), amd64 (64 бита) | Сборка и тесты в отдельных окружениях Debian |
+| Unix | Linux i386 (32 бита), amd64 (64 бита) | Сборка и тесты с GCC multilib на Ubuntu, проверка разрядности ELF |
 | Windows | x86-64 (64 бита) | Сборка и тесты в MSYS2 |
-| Web | WebAssembly (wasm32) | Сборка, тесты логики и архив rally-web |
+| Web | WebAssembly (wasm32) | Сборка, тесты логики и архив rally-web с автономным rally.html |
 
 Разрядность нативной программы выводится при запуске по размеру указателя.
 Для демонстрации на защите можно запустить make smoke, затем make test,
