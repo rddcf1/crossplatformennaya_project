@@ -1,0 +1,38 @@
+name: Rally 16
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        arch: [amd64, i386]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test inside a native-width Debian userland
+        run: |
+          docker run --rm -v "$PWD:/game" -w /game ${{ matrix.arch }}/debian:bookworm-slim sh -ec '
+            apt-get update
+            apt-get install -y --no-install-recommends build-essential libsdl2-dev curl ca-certificates
+            make -j2 all test smoke
+            getconf LONG_BIT'
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          install: make curl tar gzip mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-SDL2
+      - shell: msys2 {0}
+        run: make CC=gcc all test smoke
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker run --rm -v "$PWD:/src" -w /src emscripten/emsdk:3.1.74 make web
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rally-web
+          path: build/web/
