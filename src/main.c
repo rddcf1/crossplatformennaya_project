@@ -74,8 +74,14 @@ int main(int argc, char **argv) {
     int smoke = argc > 1 && !strcmp(argv[1], "--smoke");
     SDL_SetMainReady();
     if (SDL_Init(SDL_INIT_VIDEO)) goto error;
+#ifdef __EMSCRIPTEN__
+    const int width = 640, height = 360;
+    SDL_SetHint(SDL_HINT_RENDER_DRIVER, "software");
+#else
+    const int width = 960, height = 540;
+#endif
     window = SDL_CreateWindow("Rally 16", SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED,
-                              960, 540, smoke ? SDL_WINDOW_HIDDEN : SDL_WINDOW_RESIZABLE);
+                              width, height, smoke ? SDL_WINDOW_HIDDEN : SDL_WINDOW_RESIZABLE);
     if (!window) goto error;
     renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_PRESENTVSYNC);
     if (!renderer) renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_SOFTWARE);
@@ -98,6 +104,7 @@ int main(int argc, char **argv) {
             lua_tointeger(L, -1) != 1) return 1;
     } else {
 #ifdef __EMSCRIPTEN__
+        frame();
         emscripten_set_main_loop(frame, 0, 1);
 #else
         while (running) { frame(); SDL_Delay(1); }

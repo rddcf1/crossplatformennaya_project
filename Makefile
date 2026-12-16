@@ -40,10 +40,14 @@ web: build/web/index.html
 
 # Compile the runtime again for wasm32, excluding Lua's two standalone programs.
 LUA_C = $(filter-out $(LUA)/lua.c $(LUA)/luac.c,$(wildcard $(LUA)/*.c))
-build/web/index.html: $(SRC) src/view.h game.lua shell.html $(LUA)/Makefile
+.PHONY: offline
+offline: build/rally.html
+build/rally.html: WEB_FLAGS = -sSINGLE_FILE=1
+
+build/web/index.html build/rally.html: $(SRC) src/view.h game.lua shell.html $(LUA)/Makefile
 	mkdir -p build/web
 	emcc -O2 -I$(LUA) $(SRC) $(LUA_C) -sUSE_SDL=2 -sALLOW_MEMORY_GROWTH=1 \
-	  --embed-file game.lua --shell-file shell.html -o $@
+	  $(WEB_FLAGS) --embed-file game.lua --shell-file shell.html -o $@
 
 .PHONY: web-test
 web-test: build/check.js
