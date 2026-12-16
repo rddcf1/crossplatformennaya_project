@@ -21,3 +21,6 @@ $(LUA)/Makefile: build/lua.tar.gz
 $(LUA)/lua: $(LUA)/Makefile
 	$(MAKE) -C $(LUA) CC="$(CC)" MYCFLAGS="$(CFLAGS)" lua
 
+test: $(LUA)/lua
+	$(LUA)/lua tests/game.lua
+
