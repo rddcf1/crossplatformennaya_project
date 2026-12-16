@@ -44,3 +44,11 @@ build/web/index.html: $(SRC) src/view.h game.lua shell.html $(LUA)/Makefile
 	mkdir -p build/web
 	emcc -O2 -I$(LUA) $(SRC) $(LUA_C) -sUSE_SDL=2 -sALLOW_MEMORY_GROWTH=1 \
 	  --embed-file game.lua --shell-file shell.html -o $@
+
+.PHONY: web-test
+web-test: build/check.js
+	node build/check.js tests/game.lua
+
+build/check.js: tests/game.lua game.lua $(LUA)/Makefile
+	emcc -O1 -I$(LUA) $(LUA)/lua.c $(LUA_C) --embed-file game.lua \
+	  --embed-file tests/game.lua -sEXIT_RUNTIME=1 -o $@
