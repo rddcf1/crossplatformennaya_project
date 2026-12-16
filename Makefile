@@ -24,3 +24,13 @@ $(LUA)/lua: $(LUA)/Makefile
 test: $(LUA)/lua
 	$(LUA)/lua tests/game.lua
 
+SRC = src/main.c src/view.c
+SDL = $(shell sdl2-config --cflags --libs)
+all: build/rally
+
+build/rally: $(SRC) src/view.h $(LUA)/lua
+	$(CC) $(FLAGS) -DSDL_MAIN_HANDLED $(SRC) $(LUA)/liblua.a $(SDL) -lm -o $@
+
+.PHONY: smoke
+smoke: build/rally
+	SDL_VIDEODRIVER=dummy ./build/rally --smoke
