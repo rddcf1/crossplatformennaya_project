@@ -1,0 +1,5 @@
+local utils = require('utils')
+print('Task 6: module utils')
+print('rnd:', utils.rnd())
+print('hex:', utils.hex(255))
+print('sum:', utils.sum({1,2,3}))

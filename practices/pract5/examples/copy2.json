@@ -1,0 +1,50 @@
+[
+  {
+    "op": "const",
+    "args": [
+      240
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "write",
+    "args": []
+  },
+  {
+    "op": "const",
+    "args": [
+      241
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      201
+    ]
+  },
+  {
+    "op": "write",
+    "args": []
+  },
+  {
+    "op": "const",
+    "args": [
+      242
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      202
+    ]
+  },
+  {
+    "op": "write",
+    "args": []
+  }
+]

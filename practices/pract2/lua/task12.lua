@@ -1,0 +1,10 @@
+package.cpath = './build/?.so;' .. package.cpath
+local native = require('native')
+assert(native.rnd() == 270369)
+assert(native.sum({1, 2, 3}, 10) == 16)
+assert(math.abs(native.rsqrt(4) - 0.5) < 0.001)
+local a = native.smooth({10,20,30,40}, 0.5)
+assert(a[1] == 10 and a[2] == 15 and a[3] == 22.5 and a[4] == 31.25)
+assert(#native.smooth({}, 0.5) == 0)
+assert(not pcall(native.smooth, {1,2}, -1))
+print('Task 12 Lua: PASS', native.sum({1,2,3}), native.rsqrt(4), table.concat(a, ', '))

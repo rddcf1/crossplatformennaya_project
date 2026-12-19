@@ -1,0 +1,19 @@
+test_accumulator_sub_and_jpos (__main__.PracticeTests) ... ok
+test_all_sum_machines (__main__.PracticeTests) ... ok
+test_bad_assembly (__main__.PracticeTests) ... ok
+test_bad_input_and_eof (__main__.PracticeTests) ... ok
+test_binary_roundtrip (__main__.PracticeTests) ... ok
+test_binary_signed_and_division (__main__.PracticeTests) ... ok
+test_binary_validation (__main__.PracticeTests) ... ok
+test_discriminant_machines (__main__.PracticeTests) ... ok
+test_discriminant_overflow (__main__.PracticeTests) ... ok
+test_exact_decimal_encoding (__main__.PracticeTests) ... ok
+test_execution_errors (__main__.PracticeTests) ... ok
+test_forward_label_comments_and_default_const (__main__.PracticeTests) ... ok
+test_pass1 (__main__.PracticeTests) ... ok
+test_pass2 (__main__.PracticeTests) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.214s
+
+OK

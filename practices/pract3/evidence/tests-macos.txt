@@ -1,0 +1,28 @@
+test_all_examples (test_practice.CliTests) ... ok
+test_missing_file (test_practice.CliTests) ... ok
+test_arithmetic (test_practice.LispTests) ... ok
+test_arrays (test_practice.LispTests) ... ok
+test_ascii (test_practice.LispTests) ... ok
+test_errors (test_practice.LispTests) ... ok
+test_factorials (test_practice.LispTests) ... ok
+test_lazy_if (test_practice.LispTests) ... ok
+test_lexical_closure (test_practice.LispTests) ... ok
+test_mandelbrot (test_practice.LispTests) ... ok
+test_original_lecture (test_practice.LispTests) ... ok
+test_repl (test_practice.LispTests) ... ok
+test_rng_and_svg (test_practice.LispTests) ... ok
+test_strings_comments_config (test_practice.LispTests) ... ok
+test_arrays (test_practice.MiniTests) ... ok
+test_branches (test_practice.MiniTests) ... ok
+test_case (test_practice.MiniTests) ... ok
+test_date (test_practice.MiniTests) ... ok
+test_functions (test_practice.MiniTests) ... ok
+test_loops (test_practice.MiniTests) ... ok
+test_original_lecture (test_practice.MiniTests) ... ok
+test_precedence (test_practice.MiniTests) ... ok
+test_syntax_errors (test_practice.MiniTests) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.315s
+
+OK

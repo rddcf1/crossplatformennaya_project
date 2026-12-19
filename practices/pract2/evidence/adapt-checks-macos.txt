@@ -1,0 +1,52 @@
+Standalone Lua:	Lua 5.4
+Hello from Lua!
+Task 1: Hello from Lua!
+Task 2: D(1, -3, 2) =	1
+Task 3: rnd =	270369	67634689	2647435461
+Task 4: hex =	0xff	-0xff	0x0
+Task 5: sum =	6	16
+Task 6: utils =	307599695	0x10	30
+Task 7: directory lua:
+  tasks1_7.lua
+  game.lua
+  task04.lua
+  task05.lua
+  task07.lua
+  task06.lua
+  task12.lua
+  task02.lua
+  square.lua
+  task03.lua
+Tasks 1-7: PASS
+Task 12 Lua: PASS	6.0	0.49915358424187	10.0, 15.0, 22.5, 31.25
+Score: 1
+Game movement, collision, bounds, restart: PASS
+Standalone Lua:	Lua 5.4
+Hello from Lua!
+Task 1: Hello from Lua!
+Task 2: D(1, -3, 2) =	1
+Task 3: rnd =	270369	67634689	2647435461
+Task 4: hex =	0xff	-0xff	0x0
+Task 5: sum =	6	16
+Task 6: utils =	307599695	0x10	30
+Task 7: directory lua:
+  tasks1_7.lua
+  game.lua
+  task04.lua
+  task05.lua
+  task07.lua
+  task06.lua
+  task12.lua
+  task02.lua
+  square.lua
+  task03.lua
+Tasks 1-7: PASS
+Task 12 Lua: PASS	6.0	0.49915358424187	10.0, 15.0, 22.5, 31.25
+Score: 1
+Game movement, collision, bounds, restart: PASS
+C library + Python: PASS
+Engine: 1 frames
+Engine: 120 frames
+SDL offscreen rendering: PASS
+All available checks passed. Run the C# example separately (README).
+Available checks passed. Task 12 Java/C# must be checked separately.

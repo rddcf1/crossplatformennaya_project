@@ -1,0 +1,40 @@
+
+=== TASK 1 / STAGE 1 ===
+A=26, B=28, C=43
+A=46, B=9, C=55
+A=49, B=238, C=60, D=20
+A=59, B=23, C=65
+IR: 4 instructions (binary not written)
+
+=== TASK 1 / STAGE 2 ===
+0x1A, 0x67, 0x05, 0x00, 0x00, 0x00
+0x6E, 0xE2, 0x06, 0x00, 0x00, 0x00
+0xB1, 0x3B, 0x80, 0x47, 0x01, 0x00
+0xFB, 0x25, 0x08, 0x00, 0x00, 0x00
+Size: 24 bytes
+
+=== TASK 1 / STAGE 3 ===
+Size: 72 bytes
+Executed: 12 instructions; dump: generated/task1/copy1.xml
+Result: [7, -3, 0]
+CHECK OK: copy1
+
+=== TASK 1 / STAGE 4 ===
+Size: 24 bytes
+Executed: 4 instructions; dump: generated/task1/alu1.xml
+Result: [17]
+CHECK OK: alu1
+
+=== TASK 1 / STAGE 5 ===
+Size: 192 bytes
+Executed: 32 instructions; dump: generated/task1/vector1_1.xml
+Result: [8, 3, 0, 1, 4, 9, 12, 1]
+CHECK OK: vector1_1
+Size: 192 bytes
+Executed: 32 instructions; dump: generated/task1/vector1_2.xml
+Result: [0, 0, 1, 1, 100, 100, 7, 7]
+CHECK OK: vector1_2
+Size: 192 bytes
+Executed: 32 instructions; dump: generated/task1/vector1_3.xml
+Result: [12, 23, 34, 45, 56, 67, 78, 89]
+CHECK OK: vector1_3

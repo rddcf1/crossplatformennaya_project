@@ -1,0 +1,40 @@
+
+=== TASK 3 / STAGE 1 ===
+A=143, B=635
+A=227, B=517
+A=251, B=32
+A=48, B=739
+IR: 4 instructions (binary not written)
+
+=== TASK 3 / STAGE 2 ===
+0x8F, 0x7B, 0x02, 0x00, 0x00
+0xE3, 0x05, 0x02
+0xFB, 0x20, 0x00, 0x00, 0x00
+0x30, 0xE3, 0x02, 0x00, 0x00
+Size: 18 bytes
+
+=== TASK 3 / STAGE 3 ===
+Size: 39 bytes
+Executed: 9 instructions; dump: generated/task3/copy3.json
+Result: [7, -3, 0]
+CHECK OK: copy3
+
+=== TASK 3 / STAGE 4 ===
+Size: 10 bytes
+Executed: 2 instructions; dump: generated/task3/alu3.json
+Result: [-1]
+CHECK OK: alu3
+
+=== TASK 3 / STAGE 5 ===
+Size: 50 bytes
+Executed: 10 instructions; dump: generated/task3/vector3_1.json
+Result: [-1, 0, 1, -1, 1]
+CHECK OK: vector3_1
+Size: 50 bytes
+Executed: 10 instructions; dump: generated/task3/vector3_2.json
+Result: [0, 0, 0, 0, 0]
+CHECK OK: vector3_2
+Size: 50 bytes
+Executed: 10 instructions; dump: generated/task3/vector3_3.json
+Result: [1, -1, 1, -1, 1]
+CHECK OK: vector3_3

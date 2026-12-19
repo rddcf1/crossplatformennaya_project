@@ -1,0 +1,6 @@
+[
+  {"op": "const", "args": [38]},
+  {"op": "read", "args": [309]},
+  {"op": "write", "args": []},
+  {"op": "pow", "args": [180, 1]}
+]

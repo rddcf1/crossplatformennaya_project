@@ -1,0 +1,12 @@
+macOS-26.6-arm64-arm-64bit
+Python 3.10.11 | best of 5; includes calls and conversions as labelled
+rsqrt C + ctypes                              0.254 us/call
+rsqrt Python bit algorithm                    0.589 us/call
+1 / math.sqrt (reference)                     0.071 us/call
+Python bit algorithm / C: 2.31x
+Relative error: 0.0006026255301531114
+smooth C wrapper: list -> list            11632.171 us/call
+smooth Python: list -> list                7705.275 us/call
+Python / C wrapper: 0.66x
+smooth C: preallocated buffers              266.316 us/call
+The buffer-only result excludes creating arrays and returning a Python list.

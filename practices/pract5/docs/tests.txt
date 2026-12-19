@@ -1,0 +1,22 @@
+test_abs_register_operand_and_memory_destination (test_alu.AluTests) ... ok
+test_alu_examples (test_alu.AluTests) ... ok
+test_pow_errors_and_special_cases (test_alu.AluTests) ... ok
+test_pow_large_integer_exact (test_alu.AluTests) ... ok
+test_pow_operand_order_and_both_offsets (test_alu.AluTests) ... ok
+test_sgn_all_cases (test_alu.AluTests) ... ok
+test_all_twelve_specification_sequences (test_codec.CodecTests) ... ok
+test_boundary_fields (test_codec.CodecTests) ... ok
+test_invalid_binary (test_codec.CodecTests) ... ok
+test_invalid_source (test_codec.CodecTests) ... ok
+test_copy_all_three_models (test_memory.MemoryTests) ... ok
+test_initial_memory_errors (test_memory.MemoryTests) ... ok
+test_memory_validation (test_memory.MemoryTests) ... ok
+test_unified_memory_read_code (test_memory.MemoryTests) ... ok
+test_unified_memory_self_modification (test_memory.MemoryTests) ... ok
+test_all_nine_vectors_and_dump_formats (test_vectors.VectorTests) ... ok
+test_cli_all_variants (test_vectors.VectorTests) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.556s
+
+OK

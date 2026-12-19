@@ -1,0 +1,202 @@
+[
+  {
+    "op": "const",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      220
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "pow",
+    "args": [
+      0,
+      0
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      220
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      201
+    ]
+  },
+  {
+    "op": "pow",
+    "args": [
+      1,
+      0
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      220
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      202
+    ]
+  },
+  {
+    "op": "pow",
+    "args": [
+      2,
+      0
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      220
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      203
+    ]
+  },
+  {
+    "op": "pow",
+    "args": [
+      3,
+      0
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      220
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      204
+    ]
+  },
+  {
+    "op": "pow",
+    "args": [
+      4,
+      0
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      220
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      205
+    ]
+  },
+  {
+    "op": "pow",
+    "args": [
+      5,
+      0
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      220
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      206
+    ]
+  },
+  {
+    "op": "pow",
+    "args": [
+      6,
+      0
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      200
+    ]
+  },
+  {
+    "op": "const",
+    "args": [
+      220
+    ]
+  },
+  {
+    "op": "read",
+    "args": [
+      207
+    ]
+  },
+  {
+    "op": "pow",
+    "args": [
+      7,
+      0
+    ]
+  }
+]

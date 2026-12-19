@@ -1,0 +1,7 @@
+node tests/test_wasm.mjs
+PASS task 10: five formula cases, S(10) = 55
+PASS task 11: three sum dialogues; imports are env.prompt and env.alert
+node tests/test_page.mjs
+55
+55
+PASS page JS: load, button actions, invalid input, cancellation and restart (mocked DOM).
